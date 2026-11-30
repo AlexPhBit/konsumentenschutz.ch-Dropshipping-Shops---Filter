@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - Liste problematischer Dropshipping-Shops (Konsumentenschutz)
 ! Source: https://www.konsumentenschutz.ch/online-ratgeber/dropshipping-die-stolpersteine-beim-onlinehandel-mit-billigware-aus-china/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zur Stiftung fuer Konsumentenschutz. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-11-17T18:54:29.671410+00:00
+! Generated: 2026-11-30T23:02:33.557930+00:00
 ||adamandrose-clo.com^
 ||adams-fashion.com^
 ||adhs.store^
@@ -9,6 +9,7 @@
 ||adrina-zurich.ch^
 ||adventure-shop.at^
 ||adventures-world.com^
+||aelora.ch^
 ||aeroback.ch^
 ||aerova.ch^
 ||agogpets.ch^
@@ -43,6 +44,7 @@
 ||alpenkrone.ch^
 ||alpenmarket.ch^
 ||alpensattel.de^
+||alpenschliff.ch^
 ||alpenwarm.shop^
 ||alpexswiss.com^
 ||alphara.ch^
@@ -419,6 +421,7 @@
 ||elegantum.ch^
 ||eleganz-haus.de^
 ||elenastil.com^
+||eleonorezurich.ch^
 ||elesira.com^
 ||elevenforest.com^
 ||elinora.ch^
@@ -523,9 +526,11 @@
 ||fomazi.ch^
 ||foraa.ch^
 ||foxypets.ch^
+||franziskamode.ch^
 ||fraule.ch^
 ||frederiksen-fashion.com^
 ||freekee.ch^
+||frei-mode.ch^
 ||frest.shop^
 ||freymode.ch^
 ||friedrichmode.de^
@@ -534,6 +539,7 @@
 ||fulanda.com^
 ||fullmoonsummer.com^
 ||funfeet.ch^
+||funkyfeet.ch^
 ||furlove.ch^
 ||fusevio.ch^
 ||fusion-recovery.com^
@@ -577,6 +583,7 @@
 ||glorierswitzerland.com^
 ||glowholic.ch^
 ||glownow.ch^
+||glowplus.ch^
 ||glowyhome.ch^
 ||glowyshop.ch^
 ||glpformula.com^
@@ -626,6 +633,7 @@
 ||hello-noveo.ch^
 ||hellobeaume.com^
 ||hellonoveo.ch^
+||helvano.ch^
 ||helvetashop.ch^
 ||helvetia-mode.com^
 ||helvetisch-stil.com^
@@ -707,6 +715,7 @@
 ||juniorzauber.ch^
 ||just-bern.com^
 ||just4dogs.ch^
+||juwelierelena.ch^
 ||juwelierkeller.ch^
 ||kadabar.com^
 ||kaleaa.ch^
@@ -744,6 +753,7 @@
 ||kobenhavn-modehus.dk^
 ||koerperhilfe.de^
 ||kolibrin.de^
+||komfera.com^
 ||koprina.ch^
 ||korra.ch^
 ||kovali.de^
@@ -837,6 +847,7 @@
 ||luce-bella.com^
 ||luckybag.ch^
 ||luernafemme.com^
+||lufeon.com^
 ||luinea.ch^
 ||luking.ch^
 ||lulafashion.com^
@@ -930,6 +941,7 @@
 ||memashop.ch^
 ||mendosa.ch^
 ||mendosa.shop^
+||mervor.ch^
 ||mesano.ch^
 ||metanel.ch^
 ||meyer-falk.com^
@@ -1030,6 +1042,7 @@
 ||mylittleworld.ch^
 ||myluxina.ch^
 ||mymini-me.ch^
+||mymirelia.ch^
 ||mynova.ch^
 ||mysalights.com^
 ||nabolu.de^
@@ -1082,6 +1095,7 @@
 ||nomirituals.com^
 ||nooka.ch^
 ||noovis.ch^
+||nora-keller.ch^
 ||nora-zurich.ch^
 ||nordheim-mode.de^
 ||nordicglow.ch^
@@ -1132,6 +1146,7 @@
 ||olivia-brownuk.com^
 ||olivia-modehaus.com^
 ||olivias-boutique.fr^
+||oliviazurich.ch^
 ||olley.ch^
 ||omnifley.ch^
 ||omnipoint.ch^
@@ -1147,6 +1162,7 @@
 ||orgalife.ch^
 ||organisieredich.ch^
 ||orivix.ch^
+||orthena.ch^
 ||ortho-pulse.de^
 ||orthoback.de^
 ||orthoclarity.com^
@@ -1346,11 +1362,13 @@
 ||statiko.com^
 ||steigenberger-zurich.com^
 ||steiner-bern.ch^
+||steiner-boutique.ch^
 ||steinermode.ch^
 ||steinsee.com^
 ||stella-zurich.com^
 ||stellabrillantejewellery.ch^
 ||stilnestes.com^
+||stivali.ch^
 ||stmoritz-boutique.ch^
 ||storeo.ch^
 ||storevillage.ch^
@@ -1612,6 +1630,7 @@
 ||willowandrosestore.com^
 ||wilma-tassen.nl^
 ||wohlstil.com^
+||wohnhaus-luzern.ch^
 ||wohnherz.ch^
 ||wolffashion.de^
 ||wolkenschaukel.de^
