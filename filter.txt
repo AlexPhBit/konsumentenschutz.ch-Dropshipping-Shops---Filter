@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - Liste problematischer Dropshipping-Shops (Konsumentenschutz)
 ! Source: https://www.konsumentenschutz.ch/online-ratgeber/dropshipping-die-stolpersteine-beim-onlinehandel-mit-billigware-aus-china/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zur Stiftung fuer Konsumentenschutz. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-11-30T23:02:33.557930+00:00
+! Generated: 2026-12-02T07:28:16.191937+00:00
 ||adamandrose-clo.com^
 ||adams-fashion.com^
 ||adhs.store^
@@ -1231,7 +1231,6 @@
 ||relaxedbody.ch^
 ||relaxi.ch^
 ||releave.ch^
-||releavecushion.com^
 ||relivira.ch^
 ||remesador.es^
 ||remobasel.com^
@@ -1575,7 +1574,6 @@
 ||vlizo-zurich.ch^
 ||vlizo-zurich.com^
 ||vlizo.com^
-||voelkli.ch^
 ||vogel-mode.ch^
 ||vogish.ch^
 ||vogue-zurich.com^
