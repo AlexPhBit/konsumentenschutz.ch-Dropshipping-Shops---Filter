@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - Liste problematischer Dropshipping-Shops (Konsumentenschutz)
 ! Source: https://www.konsumentenschutz.ch/online-ratgeber/dropshipping-die-stolpersteine-beim-onlinehandel-mit-billigware-aus-china/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zur Stiftung fuer Konsumentenschutz. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-02T07:28:16.191937+00:00
+! Generated: 2026-12-17T16:12:21.549095+00:00
 ||adamandrose-clo.com^
 ||adams-fashion.com^
 ||adhs.store^
@@ -54,6 +54,7 @@
 ||alpinelegance.com^
 ||alpiner-stil.com^
 ||alpinesure.ch^
+||alpmatt.com^
 ||alpyn.ch^
 ||alremazurich.com^
 ||altermann-modehaus.com^
@@ -316,6 +317,7 @@
 ||coozy.ch^
 ||copona.ch^
 ||coreex.ch^
+||correvashop.de^
 ||cosmos-bracelets.co^
 ||couturelondon.uk^
 ||cozeymaison.com^
@@ -509,6 +511,7 @@
 ||fitast.ch^
 ||fitshape.ch^
 ||fitspine.ch^
+||fiya.ch^
 ||fizzclean.ch^
 ||flair-hamburg.de^
 ||flair-mode.com^
@@ -901,6 +904,7 @@
 ||male-nach-zahle.ch^
 ||malifer.ch^
 ||mamazon.ch^
+||mancora.ch^
 ||manel-zurich.ch^
 ||manufakturgruber.com^
 ||marenmaymodehaus.ch^
@@ -1085,6 +1089,7 @@
 ||ninapedersen.com^
 ||ninefit.ch^
 ||nivro.ch^
+||nla-shop.ch^
 ||noa-bern.com^
 ||nobliance.com^
 ||noe-lou.com^
@@ -1264,6 +1269,7 @@
 ||salova.ch^
 ||salva-zurich.com^
 ||sandra-zurich.com^
+||sanuro.ch^
 ||sara-modewinkeltje.nl^
 ||sarah-schweiz.com^
 ||sarando-shop.com^
@@ -1627,6 +1633,7 @@
 ||willibraun.ch^
 ||willowandrosestore.com^
 ||wilma-tassen.nl^
+||wirbelfrei.de^
 ||wohlstil.com^
 ||wohnhaus-luzern.ch^
 ||wohnherz.ch^
