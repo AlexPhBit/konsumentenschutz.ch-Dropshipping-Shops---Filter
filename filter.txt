@@ -1,7 +1,7 @@
 ! Title: Inoffizielle Kopie - Liste problematischer Dropshipping-Shops (Konsumentenschutz)
 ! Source: https://www.konsumentenschutz.ch/online-ratgeber/dropshipping-die-stolpersteine-beim-onlinehandel-mit-billigware-aus-china/
 ! Disclaimer: Inoffizielle, automatisch erzeugte Kopie. Keine Verbindung zur Stiftung fuer Konsumentenschutz. Keine Gewaehr fuer Richtigkeit und Vollstaendigkeit.
-! Generated: 2026-12-18T22:34:51.497818+00:00
+! Generated: 2026-12-22T17:20:50.325520+00:00
 ||adamandrose-clo.com^
 ||adams-fashion.com^
 ||adhs.store^
@@ -132,6 +132,7 @@
 ||balany.ch^
 ||balex-zurich.com^
 ||balus.ch^
+||balvena.ch^
 ||barbayl.ch^
 ||barefooted.de^
 ||barekick.com^
@@ -184,6 +185,7 @@
 ||berge-bern.com^
 ||berger-luzern.ch^
 ||bergerzurich.com^
+||bergfund.ch^
 ||bergkraftshop.ch^
 ||bergmode.ch^
 ||bergschatz.de^
@@ -199,6 +201,7 @@
 ||betheknow.com^
 ||betterbreathe.ch^
 ||bh-welt.ch^
+||bienenbeutel.ch^
 ||bigrey.ch^
 ||bikeheroes.at^
 ||bingen.ch^
@@ -289,10 +292,12 @@
 ||chiclyberlin.de^
 ||chiclyzurich.ch^
 ||chicquemoda.com^
+||chindelia.com^
 ||chinderfunke.ch^
 ||chindliwelt.ch^
 ||clairemode.com^
 ||claracoboutique.ch^
+||claravie.ch^
 ||clark-fashion.com^
 ||claudia-atelier.de^
 ||claudiamonikazurich.com^
@@ -344,6 +349,7 @@
 ||dambo.ch^
 ||dandamm.com^
 ||das-essentials.ch^
+||das-modehaus.ch^
 ||das-montessori-spielzeug.de^
 ||daseine.ch^
 ||dashausderjuwelenschweiz.com^
@@ -1205,6 +1211,7 @@
 ||pfotenquelle.com^
 ||pikk.ch^
 ||pimdy.com^
+||pistenkopf.ch^
 ||pluffi.com^
 ||postilo.ch^
 ||potterpremiumstore.com^
