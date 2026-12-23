@@ -52,6 +52,6 @@ jobs:
           exit 0
         fi
 
-        git commit -m "Update filter ($(date -u +%Y-%m-%dT%H:%M:%SZ)) [$DOMAINS domains]"
+        git commit -m "Update filter ($(date -u +%Y-%m-%dT%H:%M:%SZ)) $DOMAINS domains"
         git pull --rebase origin main
         git push origin main
