@@ -5,7 +5,7 @@ https://www.konsumentenschutz.ch/online-ratgeber/dropshipping-die-stolpersteine-
 
 Link zur Filterliste für AdGuard-Home oder Pi-hole
 ```
-https://raw.githubusercontent.com/AlexPhBit/konsumentenschutz.ch-Dropshipping-Shops---Filter/refs/heads/main/filter.txt
+https://raw.githubusercontent.com/AlexPhBit/konsumentenschutz.ch-Dropshipping-Shops---Filter/main/filter.txt
 ```
 
 ## Haftungsausschluss
